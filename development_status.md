@@ -24,3 +24,5 @@
 - Integrated `brjoey/CBSI-CentralBank-BERT` as the new default model in `scripts/run_finance_sentiment.py`.
 - Added explicit CBSI label normalization to map output IDs to `neutral`, `dovish`, and `hawkish`.
 - Expanded unit tests with coverage for label normalization logic.
+- Added `scripts/run_finance_sentiment_colab.ipynb`, a Colab-ready notebook version of the sentiment pipeline.
+- Included configurable CSV path variables plus an alternative `load_dataset_from_colab_upload()` helper for interactive uploads.
