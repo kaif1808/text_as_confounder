@@ -1,0 +1,17 @@
+transformers
+huggingface_hub
+datasets
+accelerate
+sentencepiece
+torch
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+linearmodels
+statspai
+nltk
+vaderSentiment
+textblob
+python-dotenv
